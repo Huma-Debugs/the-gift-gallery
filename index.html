@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The Gift Gallery - Make Every Moment Special. Discover beautiful gifts and accessories.">
+    <meta name="theme-color" content="#B77B83">
+    <title>The Gift Gallery | Make Every Moment Special</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <a href="#shop" class="skip-link">Skip to products</a>
+
+    <div class="announcement">
+        <p>Free delivery on orders over Rs. 5,000 &nbsp;|&nbsp; Free gift wrapping on every order</p>
+    </div>
+
+    <header class="header">
+        <div class="container navbar">
+
+            <a href="index.html" class="logo">The Gift <span>Gallery.</span></a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+
+            <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+                <a href="#home">Home</a>
+                <a href="pages/shop.html">Shop</a>
+                <a href="pages/shop.html?category=Birthday%20Gifts">Birthday</a>
+                <a href="pages/shop.html?category=Flowers">Flowers</a>
+                <a href="pages/shop.html?category=Jewelry">Jewelry</a>
+                <a href="pages/about.html">Our Story</a>
+                <a href="pages/contact.html">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="pages/shop.html" class="search-btn" aria-label="Search products">⌕</a>
+                <a href="pages/login.html" class="search-btn" id="accountLink" aria-label="Login or register">👤</a>
+                <a href="pages/cart.html" class="cart-btn" id="cartButton" aria-label="Open shopping bag">
+                    Bag (<span id="cartCount">0</span>)
+                </a>
+            </div>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Hero -->
+        <section class="hero" id="home">
+            <div class="container hero-grid">
+
+                <div class="hero-content">
+                    <p class="eyebrow">Thoughtful gifts, beautiful moments</p>
+
+                    <h1>Make every <br> moment <span>special</span></h1>
+
+                    <p class="hero-description">
+                        Discover thoughtful gifts and beautiful little things
+                        that make every occasion unforgettable.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="pages/shop.html" class="primary-btn">Explore Collection</a>
+                        <a href="#categories" class="secondary-btn">Shop by Occasion</a>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="hero-image hero-slider" id="heroSlider" role="region" aria-label="Featured gifts">
+                        <div class="hero-slides">
+                            <img class="hero-slide active" src="assets/images/banners/hero.jpg" alt="Beautifully wrapped gifts with ribbons">
+                            <img class="hero-slide" src="assets/images/banners/hero-2.jpg" alt="A gift with a pretty ribbon">
+                            <img class="hero-slide" src="assets/images/banners/hero-3.jpg" alt="Thoughtful gifts for every occasion">
+                        </div>
+    <div class="hero-dots" id="heroDots"></div>
+</div>
+                    <div class="hero-badge">
+                        <span aria-hidden="true">🎀</span>
+                        <div>
+                            <strong>Free gift wrapping</strong>
+                            <small>on every order</small>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Why choose us -->
+        <section class="trust-strip" aria-label="Our promises">
+            <div class="container trust-grid">
+                <div class="trust-item">
+                    <span aria-hidden="true">🚚</span>
+                    <div><h3>Fast delivery</h3><p>Across Pakistan</p></div>
+                </div>
+                <div class="trust-item">
+                    <span aria-hidden="true">🎀</span>
+                    <div><h3>Gift wrapping</h3><p>Free with every order</p></div>
+                </div>
+                <div class="trust-item">
+                    <span aria-hidden="true">💳</span>
+                    <div><h3>Easy payment</h3><p>Cash on delivery available</p></div>
+                </div>
+                <div class="trust-item">
+                    <span aria-hidden="true">💬</span>
+                    <div><h3>Friendly support</h3><p>We reply within hours</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories -->
+<section class="categories section-padding" id="categories">
+    <div class="container">
+
+        <div class="section-heading">
+            <p class="eyebrow">Find something beautiful</p>
+            <h2>Shop by Category</h2>
+            <p>Little surprises for every special moment.</p>
+        </div>
+
+        <div class="category-grid" id="categoryGrid"></div>
+
+    </div>
+</section>
+        <!-- Best Sellers -->
+        <section class="products section-padding" id="shop">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">Our handpicked collection</p>
+                    <h2>Best Sellers</h2>
+                    <p>Beautiful gifts, selected with love.</p>
+                </div>
+
+                <div class="product-grid" id="bestGrid"></div>
+
+                <p class="view-all">
+                    <a href="pages/shop.html" class="secondary-btn">View All Products</a>
+                </p>
+            </div>
+        </section>
+
+        <!-- New Arrivals -->
+        <section class="arrivals section-padding" id="arrivals">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">Just landed</p>
+                    <h2>New Arrivals</h2>
+                    <p>Fresh picks added to the gallery this week.</p>
+                </div>
+                <div class="product-grid" id="arrivalsGrid"></div>
+            </div>
+        </section>
+
+                <!-- Special Offer -->
+        <section class="offer">
+            <div class="container offer-box">
+
+                <span class="offer-tag">Special Offer</span>
+
+                <h2>Get <em>15% off</em> your first order</h2>
+
+                <p>Treat someone special, and treat yourself too. Apply the code at checkout.</p>
+
+                <div class="coupon">
+                    <span class="coupon-label">Use code</span>
+                    <button type="button" class="coupon-code" id="copyCode" aria-label="Copy promo code GIFT15">GIFT15</button>
+                    <span class="coupon-hint" id="copyHint">Tap to copy</span>
+                </div>
+
+                <a href="pages/shop.html" class="primary-btn">Shop the offer</a>
+
+                <p class="offer-fine">Valid on your first order. Demo offer for this project.</p>
+
+            </div>
+        </section>
+
+        <!-- About -->
+        <section class="about section-padding" id="about">
+            <div class="container about-content">
+                <p class="eyebrow">A little love in every gift</p>
+                <h2>It's not just a gift. <br>It's a feeling.</h2>
+                <p>
+                    At The Gift Gallery, we believe that the most beautiful
+                    gifts are the ones that come from the heart. Every item is
+                    chosen with care and packed to make the moment feel special.
+                </p>
+                <a href="pages/about.html" class="primary-btn">Read Our Story</a>
+            </div>
+        </section>
+
+                <!-- Reviews -->
+        <section class="reviews section-padding" id="reviews">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">Happy gifting</p>
+                    <h2>What Our Customers Say</h2>
+                    <p>Kind words from people who gifted with us.</p>
+                </div>
+
+                <div class="rating-summary">
+                    <div class="rating-big">
+                        <strong>4.9</strong>
+                        <div class="stars" aria-label="4.9 out of 5 stars">★★★★★</div>
+                        <span>Average rating</span>
+                    </div>
+                    <div class="rating-stat">
+                        <strong>500+</strong>
+                        <span>Happy customers</span>
+                    </div>
+                    <div class="rating-stat">
+                        <strong>98%</strong>
+                        <span>Would recommend us</span>
+                    </div>
+                    <div class="rating-stat">
+                        <strong>100%</strong>
+                        <span>Free gift wrapping</span>
+                    </div>
+                </div>
+
+                <div class="review-grid">
+
+                    <figure class="review-card">
+                        <span class="quote-mark" aria-hidden="true">“</span>
+                        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                        <blockquote>The hamper arrived beautifully packed. My sister loved every little detail.</blockquote>
+                        <figcaption>
+                            <span class="avatar-sm" aria-hidden="true">A</span>
+                            <div>
+                                <strong>Ayesha K.</strong>
+                                <small>Lahore</small>
+                            </div>
+                            <span class="verified">✔ Verified buyer</span>
+                        </figcaption>
+                        <p class="review-product">Purchased: Chocolate Gift Hamper</p>
+                    </figure>
+
+                    <figure class="review-card">
+                        <span class="quote-mark" aria-hidden="true">“</span>
+                        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                        <blockquote>The personalized mug was exactly what I asked for, and it came on time.</blockquote>
+                        <figcaption>
+                            <span class="avatar-sm" aria-hidden="true">S</span>
+                            <div>
+                                <strong>Sara M.</strong>
+                                <small>Karachi</small>
+                            </div>
+                            <span class="verified">✔ Verified buyer</span>
+                        </figcaption>
+                        <p class="review-product">Purchased: Personalized Mug</p>
+                    </figure>
+
+                    <figure class="review-card">
+                        <span class="quote-mark" aria-hidden="true">“</span>
+                        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                        <blockquote>Lovely jewelry and a very helpful team. I will order again for sure.</blockquote>
+                        <figcaption>
+                            <span class="avatar-sm" aria-hidden="true">H</span>
+                            <div>
+                                <strong>Hira A.</strong>
+                                <small>Islamabad</small>
+                            </div>
+                            <span class="verified">✔ Verified buyer</span>
+                        </figcaption>
+                        <p class="review-product">Purchased: Pearl Bracelet</p>
+                    </figure>
+
+                </div>
+
+                <p class="review-note">Demo reviews for this project.</p>
+
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter section-padding">
+            <div class="container newsletter-box">
+                <div>
+                    <h2>Get gift ideas in your inbox</h2>
+                    <p>New arrivals and occasion reminders. No spam.</p>
+                </div>
+                <form class="newsletter-form" onsubmit="event.preventDefault(); this.reset();">
+                    <label for="newsletterEmail" class="sr-only">Email address</label>
+                    <input type="email" id="newsletterEmail" placeholder="Your email address" required>
+                    <button type="submit" class="primary-btn">Subscribe</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer" id="contact">
+        <div class="container footer-content">
+
+            <div>
+                <a href="index.html" class="logo footer-logo">The Gift <span>Gallery.</span></a>
+                <p>Make every moment special.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Explore</h3>
+                <a href="index.html">Home</a>
+                <a href="pages/shop.html">Shop</a>
+                <a href="pages/about.html">Our Story</a>
+                <a href="pages/contact.html">Contact</a>
+            </div>
+
+            <div>
+                <h3>Contact</h3>
+                <p>Email: hello@giftgallery.example</p>
+                <p>Gifts made with love.</p>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © 2026 The Gift Gallery. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/navbar.js"></script>
+    <script src="js/hero-slider.js"></script>
+
+</body>
+</html>

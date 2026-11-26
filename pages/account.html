@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#B77B83">
+    <title>My Account | The Gift Gallery</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <div class="announcement">
+        <p>Free delivery on orders over Rs. 5,000 &nbsp;|&nbsp; Free gift wrapping on every order</p>
+    </div>
+
+    <header class="header">
+        <div class="container navbar">
+
+            <a href="../index.html" class="logo">The Gift <span>Gallery.</span></a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+
+            <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+                <a href="../index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="shop.html?category=Birthday%20Gifts">Birthday</a>
+                <a href="shop.html?category=Flowers">Flowers</a>
+                <a href="shop.html?category=Jewelry">Jewelry</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="account.html" class="search-btn" aria-label="My account">👤</a>
+                <a href="cart.html" class="cart-btn" id="cartButton" aria-label="Open shopping bag">
+                    Bag (<span id="cartCount">0</span>)
+                </a>
+            </div>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="page-banner">
+            <div class="container">
+                <nav class="breadcrumb" aria-label="Breadcrumb">
+                    <a href="../index.html">Home</a>
+                    <span aria-hidden="true">/</span>
+                    <span>My Account</span>
+                </nav>
+                <h1>My Account</h1>
+                <p>Your details and orders in one place.</p>
+            </div>
+        </section>
+
+        <section class="account-section section-padding">
+            <div class="container">
+
+                <!-- Not logged in -->
+                <div class="empty-state" id="accountGuest" hidden>
+                    <h3>Please login to see your account</h3>
+                    <p>Login or create an account to view your profile and orders.</p>
+                    <a href="login.html" class="primary-btn">Login</a>
+                </div>
+
+                <!-- Logged in -->
+                <div class="account-layout" id="accountMain" hidden>
+
+                    <aside class="account-side">
+                        <div class="avatar" id="avatar" aria-hidden="true">A</div>
+                        <h2 id="greetName">Hello</h2>
+                        <p class="account-email" id="greetEmail"></p>
+
+                        <div class="tab-list" role="tablist">
+                            <button type="button" class="tab-btn active" data-tab="orders">🧾 My Orders</button>
+                            <button type="button" class="tab-btn" data-tab="profile">👤 Profile</button>
+                            <a href="admin.html" class="tab-btn" id="adminLink" hidden>⚙️ Admin Dashboard</a>
+                        </div>
+
+                        <button type="button" class="secondary-btn logout-btn" id="logoutBtn">Logout</button>
+                    </aside>
+
+                    <div class="account-content">
+
+                        <!-- Orders -->
+                        <div id="panel-orders">
+                            <h2>My Orders</h2>
+                            <div id="ordersList"></div>
+                            <div class="empty-state" id="noOrders" hidden>
+                                <h3>No orders yet</h3>
+                                <p>When you place an order, it will show up here.</p>
+                                <a href="shop.html" class="primary-btn">Start Shopping</a>
+                            </div>
+                        </div>
+
+                        <!-- Profile -->
+                        <div id="panel-profile" hidden>
+                            <h2>Profile</h2>
+
+                            <form class="checkout-form profile-form" id="profileForm" novalidate>
+
+                                <p class="form-message" id="profileMessage" role="status" hidden></p>
+
+                                <div class="form-grid">
+
+                                    <div class="form-field">
+                                        <label for="fullName">Full name</label>
+                                        <input type="text" id="fullName" autocomplete="name">
+                                        <p class="field-error" id="fullNameError"></p>
+                                    </div>
+
+                                    <div class="form-field">
+                                        <label for="phone">Mobile number</label>
+                                        <input type="tel" id="phone" autocomplete="tel" placeholder="03XX XXXXXXX">
+                                        <p class="field-error" id="phoneError"></p>
+                                    </div>
+
+                                    <div class="form-field form-wide">
+                                        <label for="email">Email (cannot be changed)</label>
+                                        <input type="email" id="email" disabled>
+                                    </div>
+
+                                </div>
+
+                                <button type="submit" class="primary-btn">Save Changes</button>
+
+                            </form>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer" id="contact">
+        <div class="container footer-content">
+
+            <div>
+                <a href="../index.html" class="logo footer-logo">The Gift <span>Gallery.</span></a>
+                <p>Make every moment special.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Explore</h3>
+                <a href="../index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="about.html">Our Story</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div>
+                <h3>Contact</h3>
+                <p>Email: hello@giftgallery.example</p>
+                <p>Gifts made with love.</p>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © 2026 The Gift Gallery. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="../js/products.js"></script>
+    <script src="../js/cart.js"></script>
+    <script src="../js/auth.js"></script>
+    <script src="../js/account.js"></script>
+    <script src="../js/navbar.js"></script>
+
+</body>
+</html>
